@@ -2,7 +2,7 @@
 
 **Systems & Backend Engineer** focused on **high-performance**, **memory-safe**, and **secure architectures**. I build self-contained infrastructure, developer tooling, and security software using [**Rust**](https://www.rust-lang.org/), [**Go**](https://go.dev/), [**Python**](https://www.python.org/), and [**TypeScript**](https://www.typescriptlang.org/).
 
-My work sits at the intersection of **concurrency**, **low-level optimization**, and **security research**—bridging software reliability with offensive security.
+My work sits at the intersection of **concurrency**, **low-level optimization**, and **security research** — bridging software reliability with offensive security.
 
 #### My projects:
 
