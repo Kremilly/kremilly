@@ -4,6 +4,11 @@
 
 My work sits at the intersection of **concurrency**, **low-level optimization**, and **security research**—bridging software reliability with offensive security.
 
+#### My projects:
+
+- [**Kollyx**](https://github.com/Kollyx/Kollyx)
+- [**HashPic**](https://hashpic.app)
+
 <details>
   <summary><b>Personal Information</b></summary>
   <br>
