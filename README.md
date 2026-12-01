@@ -1,96 +1,57 @@
 ### 👋 Hi, I’m Kremilly
 
-I'm a **Systems & Backend Engineer** specializing in **high-performance**, **memory-safe**, and **secure architectures**. My work focuses on building the next generation of infrastructure tools using [**Rust**](https://rust-lang.org/), [**Python**](https://python.org/), [**TypeScript**](https://www.typescriptlang.org/), and [**Go**](https://go.dev/). 
+**Systems & Backend Engineer** focused on **high-performance**, **memory-safe**, and **secure architectures**. I build self-contained infrastructure, developer tooling, and security software using [**Rust**](https://www.rust-lang.org/), [**Go**](https://go.dev/), [**Python**](https://www.python.org/), and [**TypeScript**](https://www.typescriptlang.org/).
 
-I specialize in **concurrency**, **low-level optimization**, and **security research**, developing tools that bridge the gap between software reliability and offensive security.
-
-<p></p>
+My work sits at the intersection of **concurrency**, **low-level optimization**, and **security research**—bridging software reliability with offensive security.
 
 <details>
-  <summary>
-    <b>Personal information</b>
-  </summary>
-  
-  <p></p>
-  
+  <summary><b>Personal Information</b></summary>
+  <br>
   <table>
     <tr>
-      <td>🎉 Age</td>
-      <td>28 years old (April 1, 1998)</td>
+      <td>🎉 <b>Age</b></td>
+      <td>28 (April 1, 1998)</td>
+    </tr>
     <tr>
-      <td>🧑‍💼 Work</td>
+      <td>🧑‍💼 <b>Work</b></td>
       <td><a href="https://github.com/YeDawa">@YeDawa</a> // <a href="https://github.com/HashPic">@HashPic</a></td>
     </tr>
     <tr>
-      <td>🌎 Location</td>
+      <td>🌎 <b>Location</b></td>
       <td><a href="https://en.wikipedia.org/wiki/Brazil">Brazil</a></td>
     </tr>
     <tr>
-      <td>🌱 Learning</td>
+      <td>🌱 <b>Studying</b></td>
       <td><a href="https://en.wikipedia.org/wiki/Computer_science">Computer Science</a></td>
     </tr>
     <tr>
-      <td>⏳Hiperfocuses</td>
-      <td><a href="https://en.wikipedia.org/wiki/Astronomy">Astronomy</a>, <a href="https://en.wikipedia.org/wiki/Philosophy">Philosophy</a> & <a href="https://en.wikipedia.org/wiki/Psychology">Psychology</a></td>
+      <td>⏳ <b>Hyperfocuses</b></td>
+      <td><a href="https://en.wikipedia.org/wiki/Astronomy">Astronomy</a>, <a href="https://en.wikipedia.org/wiki/Philosophy">Philosophy</a> &amp; <a href="https://en.wikipedia.org/wiki/Psychology">Psychology</a></td>
     </tr>
     <tr>
-      <td>🏫 Education</td>
-      <td><a href="https://en.wikipedia.org/wiki/Systems_analysis">Systems Analysis</a> at <a href="http://www.unip.br">UNIP</a></td>
+      <td>🏫 <b>Education</b></td>
+      <td><a href="https://en.wikipedia.org/wiki/Systems_analysis">Systems Analysis</a> at <a href="https://www.unip.br">UNIP</a></td>
     </tr>
     <tr>
-      <td>💡 Languages</td>
-      <td><a href="https://python.org"> Python</a>, <a href="https://go.dev"> Go</a>, <a href="https://www.typescriptlang.org"> TypScript</a> & <a href="https://rust-lang.com"> Rust</a></td>
+      <td>💡 <b>Stack</b></td>
+      <td><a href="https://www.rust-lang.org">Rust</a>, <a href="https://go.dev">Go</a>, <a href="https://www.python.org">Python</a> &amp; <a href="https://www.typescriptlang.org">TypeScript</a></td>
     </tr>
     <tr>
-      <td>👨‍💻 First Language</td>
-      <td><a href="https://en.wikipedia.org/wiki/Visual_Basic_(.NET)">VB.Net</a> in <em><strong>2013</strong></em>
-    </text>
-  </svg>
-  </td>
+      <td>💻 <b>First Language</b></td>
+      <td><a href="https://en.wikipedia.org/wiki/Visual_Basic_(.NET)">VB.Net</a> in <em><strong>2013</strong></em></td>
     </tr>
   </table>
 </details>
 
-<p></p>
-
-<!--<table>
-  <tbody>
-    <tr>
-      <td>
-        DumpSync is a lightweight tool designed for efficiently dumping and restoring MySQL databases. Whether you need to create backups, restore databases, or transfer data between servers.
-        <br>
-        &#8192;
-        <br>
-        <b>✶ <a href='https://dumpsync.com'>Website</a></b> <b>✶ <a href='https://docs.dumpsync.com'>Docs</a></b> <b>✶ <a href='https://github.com/YeDawa/DumpSync'>Repository</a></b>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        Scimon is a tool designed for batch downloading PDF files using its own dedicated language, Monset (.mon). Monset features a very simple and quick-to-write syntax, making it easy to use.
-        <br>
-        &#8192;
-        <br>
-        <b>✶ <a href='https://scimon.dev'>Website</a></b> <b>✶ <a href='https://docs.scimon.dev'>Docs</a></b> <b>✶ <a href='https://github.com/YeDawa/Scimon'>Repository</a></b>
-      </td>
-    </tr>
-  </tbody>
-</table>-->
-
-<!-- --- -->
-
 <details>
-  <summary>
-    <b>Blog posts</b>
-  </summary>
+  <summary><b>Blog Posts</b></summary>
   <ul>
     <!-- BLOG-POST-LIST:START --><li><a href='https://kremilly.com/post/o-que-sao-compiladores'><b>O que é um Compilador?</b></a><br></li><li><a href='https://kremilly.com/post/nao-use-pollyfill'><b>Não use Polyfill.js!</b></a><br></li><li><a href='https://kremilly.com/post/porque-usar-rust'><b>Porque usar Rust?</b></a><br></li><!-- BLOG-POST-LIST:END -->
   </ul>
 </details>
 
 <details>
-  <summary>
-    <b>Documentation's</b>
-  </summary>
+  <summary><b>Documentation</b></summary>
   <ul>
     <!-- DOCS-LIST:START --><li><a href='https://docs.kremilly.com/'><b>Overview</b></a><br></li><li><a href='https://docs.kremilly.com/cve/'><b>CVE</b></a><br></li><li><a href='https://docs.kremilly.com/devto/'><b>Devto</b></a><br></li><li><a href='https://docs.kremilly.com/github/'><b>GitHub</b></a><br></li><li><a href='https://docs.kremilly.com/hiddenbytes/'><b>HiddenBytes</b></a><br></li><li><a href='https://docs.kremilly.com/ipx/'><b>IPX</b></a><br></li><li><a href='https://docs.kremilly.com/minix/'><b>Minix</b></a><br></li><li><a href='https://docs.kremilly.com/pageshot/'><b>PageShot</b></a><br></li><li><a href='https://docs.kremilly.com/passguard/'><b>PassGuard</b></a><br></li><li><a href='https://docs.kremilly.com/pdfinfo/'><b>PDFInfo</b></a><br></li><li><a href='https://docs.kremilly.com/pdfscrape/'><b>PDFScrape</b></a><br></li><li><a href='https://docs.kremilly.com/pdfthumb/'><b>PDFThumb</b></a><br></li><li><a href='https://docs.kremilly.com/qrcode/'><b>QRCode</b></a><br></li><li><a href='https://docs.kremilly.com/shadowjs/'><b>ShadowJS</b></a><br></li><li><a href='https://docs.kremilly.com/statslangs/'><b>StatsLangs</b></a><br></li><li><a href='https://docs.kremilly.com/wikipedia/'><b>Wikipedia</b></a><br></li><!-- DOCS-LIST:END -->
   </ul>
