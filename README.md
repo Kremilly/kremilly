@@ -14,7 +14,7 @@ My work sits at the intersection of **concurrency**, **low-level optimization**,
     </tr>
     <tr>
       <td>🧑‍💼 <b>Work</b></td>
-      <td><a href="https://github.com/YeDawa">@YeDawa</a> // <a href="https://github.com/HashPic">@HashPic</a></td>
+      <td><a href="https://github.com/YeDawa">@YeDawa</a> // <a href="https://github.com/HashPic">@HashPic</a> // <a href="https://github.com/Kollyx">@Kollyx</a></td>
     </tr>
     <tr>
       <td>🌎 <b>Location</b></td>
