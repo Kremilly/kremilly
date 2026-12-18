@@ -8,6 +8,7 @@ My work sits at the intersection of **concurrency**, **low-level optimization**,
 
 - [**Kollyx**](https://github.com/Kollyx/Kollyx)
 - [**HashPic**](https://hashpic.app)
+- **YeCrypt (*Soon*)**
 
 <details>
   <summary><b>Personal Information</b></summary>
